@@ -1,0 +1,16 @@
+@layer theme {
+  :root {
+    --color-gold: #D4AF37;
+    --color-gold-light: #FFD700;
+    --color-gold-dark: #B8860B;
+    --color-sandstone: #D2B48C;
+    --color-sandstone-light: #E1C699;
+    --color-sandstone-dark: #C19A6B;
+    --color-copper: #B87333;
+    --color-bronze: #CD7F32;
+
+    --gradient-gold: linear-gradient(135deg, #B8860B 0%, #D4AF37 50%, #C9A961 100%);
+    --gradient-sandstone: linear-gradient(135deg, #E1C699 0%, #D2B48C 100%);
+    --gradient-royal: linear-gradient(135deg, #D4AF37 0%, #FFA500 100%);
+  }
+}

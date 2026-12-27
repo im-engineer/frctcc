@@ -1,0 +1,10 @@
+{
+  "description": "This platform offers tailored ecommerce, school management, and hospital management solutions, designed for businesses seeking modern, efficient systems.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
